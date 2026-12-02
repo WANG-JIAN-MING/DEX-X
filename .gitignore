@@ -1,0 +1,7 @@
+.local/
+__pycache__/
+reports/
+*.apk
+*.apks
+*.so
+*.log
